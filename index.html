@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Payment form example</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="container mt-5">
+      <div class="border px-4 py-2">
+        <h1 class="fs-2 mx-0 my-1">Payment form example</h1>
+      </div>
+      <form class="border border-top-0">
+        <div class="p-4">
+          <!-- Alert start -->
+          <div
+            id="formErrorAlert"
+            class="alert alert-danger px-3 py-2 d-none"
+            role="alert"
+          >
+            Placeholder for error message (should I try to check with JS?)
+          </div>
+          <!-- Alert end -->
+
+          <!-- Card Info Start -->
+          <div class="row">
+            <div class="col-4 mb-3">
+              <label for="card-number" class="form-label">Card Number</label>
+              <input
+                type="text"
+                class="form-control"
+                id="card-number"
+                placeholder="xxxx xxxx xxxx xxxx"
+              />
+            </div>
+            <div class="col-3 mb-3">
+              <label for="amount" class="form-label">Amount</label>
+              <div class="input-group">
+                <i class="fa-solid fa-dollar-sign align-self-center"></i>
+                <input
+                  type="text"
+                  class="form-control rounded-start"
+                  id="amount"
+                  placeholder="0.00"
+                />
+              </div>
+            </div>
+            <div class="col-3 mb-3">
+              <label for="expiration-date" class="form-label"
+                >Expiration date</label
+              >
+              <div class="input-group">
+                <input
+                  type="text"
+                  class="form-control rounded"
+                  id="expiration-date"
+                  placeholder="MM"
+                />
+                <span class="fs-4 mx-2">/</span>
+                <input
+                  type="text"
+                  class="form-control rounded"
+                  id="expiration-year"
+                  placeholder="YYYY"
+                />
+              </div>
+            </div>
+            <div class="col-2 mb-3">
+              <label for="cvc" class="form-label">CVC</label>
+              <input
+                type="text"
+                class="form-control"
+                id="cvc"
+                placeholder="000"
+              />
+            </div>
+          </div>
+          <!-- Card Info End -->
+
+          <!-- Personal Info Start -->
+          <div class="row">
+            <div class="col-6 mb-3">
+              <label for="first-name" class="form-label">First Name</label>
+              <input type="text" class="form-control" id="first-name" />
+            </div>
+            <div class="col-6 mb-3">
+              <label for="last-name" class="form-label">Last Name</label>
+              <input type="text" class="form-control" id="last-name" />
+            </div>
+          </div>
+          <!-- Personal Info End -->
+
+          <!-- Billing Address Start -->
+          <div class="row">
+            <div class="col-6 mb-3">
+              <label for="billing-city" class="form-label">City</label>
+              <input type="text" class="form-control" id="billing-city" />
+            </div>
+            <div class="col-3 mb-3">
+              <label for="billing-state" class="form-label">State</label>
+              <select class="form-select" id="billing-state"></select>
+            </div>
+            <div class="col-3 mb-3">
+              <label for="billing-postal-code" class="form-label"
+                >Postal Code</label
+              >
+              <input
+                type="text"
+                class="form-control"
+                id="billing-postal-code"
+              />
+            </div>
+          </div>
+          <!-- Billing Address End -->
+
+          <!-- Bottom Section Start -->
+          <div class="row justify-content-between">
+            <div class="col-4 mb-3">
+              <label class="form-label">We accept:</label>
+              <div
+                class="d-flex justify-content-around align-items-center bg-secondary text-light p-2 rounded"
+              >
+                <i class="fa-brands fa-cc-mastercard fs-4"></i>
+                <i class="fa-brands fa-cc-visa fs-4"></i>
+                <i class="fa-brands fa-cc-diners-club fs-4"></i>
+                <i class="fa-brands fa-cc-amex fs-4"></i>
+              </div>
+            </div>
+            <div class="col-6 mb-3">
+              <label for="userNotes" class="form-label">Message</label>
+              <textarea class="form-control" id="userNotes" rows="3"></textarea>
+            </div>
+          </div>
+          <!-- Bottom Section End -->
+        </div>
+        <!-- Form Footer Start -->
+        <footer class="d-flex justify-content-end my-3 border-top pt-3 px-4">
+          <button type="submit" class="btn btn-secondary me-2 px-3">
+            Cancel
+          </button>
+          <button type="submit" class="btn btn-primary px-3">Send</button>
+        </footer>
+        <!-- Form Footer End -->
+      </form>
+    </div>
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://kit.fontawesome.com/f6422ecada.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
